@@ -1,8 +1,8 @@
 source=https://raw.githubusercontent.com/cagedbird043/fcm-hosts-next/main/fcm_dual.hosts
-generated_at=2026-12-24T14:38:50Z
+generated_at=2026-12-24T22:39:40Z
 manual=8
-fcm=50
+fcm=52
 fcm_current=24
 retention_hours=48
-total=58
+total=60
 compiled=yes
